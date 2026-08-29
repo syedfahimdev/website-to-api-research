@@ -1,0 +1,9 @@
+# .env is gitignored — it contains strong secrets
+.env
+
+# Maxun/Firecrawl scratch state
+docker-compose.override.yml
+
+# Common
+*.log
+.DS_Store
